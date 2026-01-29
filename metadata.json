@@ -1,0 +1,5 @@
+{
+  "name": "Smart Attendance & Grading Management System",
+  "description": "A high-security, OTP-based attendance and grading system for university doctors designed to prevent cheating and automate disqualification logic.",
+  "requestFramePermissions": []
+}
